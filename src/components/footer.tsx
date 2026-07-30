@@ -52,12 +52,20 @@ export function Footer() {
                   </div>
                 </div>
               ))}
-              <Link
-                href={`mailto:${companyLegal.supportEmail}`}
-                className="inline-block text-sm text-muted transition-colors hover:text-foreground"
-              >
-                {companyLegal.supportEmail}
-              </Link>
+              <div className="flex flex-col gap-1.5 text-sm">
+                <Link
+                  href={`mailto:${companyLegal.supportEmail}`}
+                  className="text-muted transition-colors hover:text-foreground"
+                >
+                  {companyLegal.supportEmail}
+                </Link>
+                <Link
+                  href={companyLegal.phoneHref}
+                  className="text-muted transition-colors hover:text-foreground"
+                >
+                  {companyLegal.phoneNumber}
+                </Link>
+              </div>
             </div>
           </div>
 

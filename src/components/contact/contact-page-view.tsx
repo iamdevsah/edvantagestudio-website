@@ -6,7 +6,7 @@ import type { ContactPageContent } from "@/content/contact/data";
 import { Button } from "@/components/ui/button";
 import { fadeUpInView } from "@/lib/motion";
 import { motion } from "framer-motion";
-import { CheckCircle2, Clock, Mail } from "lucide-react";
+import { CheckCircle2, Clock, Mail, Phone } from "lucide-react";
 import Link from "next/link";
 
 interface ContactPageViewProps {
@@ -27,7 +27,7 @@ export function ContactPageView({ content }: ContactPageViewProps) {
               className="mx-auto"
             />
           </motion.div>
-          <div className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-5">
+          <div className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-5">
             {content.contactInfo.channels.map((channel, index) => (
               <motion.div
                 key={channel.label}
@@ -37,6 +37,8 @@ export function ContactPageView({ content }: ContactPageViewProps) {
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/5 text-primary">
                   {channel.label === "Advisor Hours" ? (
                     <Clock className="h-5 w-5" />
+                  ) : channel.label.includes("Phone") ? (
+                    <Phone className="h-5 w-5" />
                   ) : (
                     <Mail className="h-5 w-5" />
                   )}

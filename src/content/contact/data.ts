@@ -56,9 +56,16 @@ export const contactPageContent: ContactPageContent = {
       "Reach out by email or through the form below. Our team responds to every inquiry with personalized guidance on programs, examinations, and enrollment.",
     channels: [
       {
+        label: "Phone / WhatsApp",
+        value: companyLegal.phoneNumber,
+        href: companyLegal.phoneHref,
+        description:
+          "Call or message our advisory team directly for program guidance and assistance.",
+      },
+      {
         label: "General Support",
-        value: "support@edvantagestudio.com",
-        href: "mailto:support@edvantagestudio.com",
+        value: companyLegal.supportEmail,
+        href: `mailto:${companyLegal.supportEmail}`,
         description:
           "Questions about programs, examinations, enrollment, or getting started with Edvantage.",
       },
@@ -75,8 +82,7 @@ export const contactPageContent: ContactPageContent = {
     title: "Contact Form",
     description:
       "Share your examination goals, target timeline, and any questions about our programs. An Edvantage advisor will follow up with personalized recommendations.",
-    note:
-      "Online form submissions are reviewed by our advisory team. For immediate assistance, email support@edvantagestudio.com directly.",
+    note: `Online form submissions are reviewed by our advisory team. For immediate assistance, call ${companyLegal.phoneNumber} or email ${companyLegal.supportEmail} directly.`,
     entities: companyEntities,
     email: companyLegal.supportEmail,
   },

@@ -57,6 +57,8 @@ export const companyContactList = companyEntities.map(formatCompanyEntityContact
 export const companyLegal = {
   name: companyEntities[0].name,
   supportEmail: "support@edvantagestudio.com",
+  phoneNumber: "+1 (717) 931-7933",
+  phoneHref: "tel:+17179317933",
   copyright: "© 2026 Edvantage Ventures LLC. All rights reserved.",
   disclaimer:
     "Edvantage provides educational support services and is not affiliated with examination authorities, universities, immigration authorities, or government agencies.",
