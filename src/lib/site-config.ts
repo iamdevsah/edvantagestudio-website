@@ -1,10 +1,10 @@
 export const siteName = "Edvantage";
 
 export const siteLogo = {
-  src: "/edvantagestudio-logo.jpeg",
+  src: "/logo.png",
   alt: "Edvantage",
-  width: 200,
-  height: 56,
+  width: 500,
+  height: 140,
 } as const;
 
 export const siteUrl =
