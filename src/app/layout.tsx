@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import Script from "next/script";
 import { siteLogo, siteName, siteUrl } from "@/lib/site-config";
 import "./globals.css";
 
@@ -47,7 +48,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} font-sans`}>{children}</body>
+      <body className={`${geistSans.variable} font-sans`}>
+        {children}
+        <Script src="https://elfsightcdn.com/platform.js" strategy="afterInteractive" />
+        <div className="elfsight-app-8b595472-7e92-4d98-804e-4bd27af138d8" data-elfsight-app-lazy></div>
+      </body>
     </html>
   );
 }
